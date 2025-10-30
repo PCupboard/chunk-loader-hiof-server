@@ -1,0 +1,9 @@
+name: chunk_loader_server
+version: '1.0'
+main: com.github.cupboard.chunkLoaderServer.Config
+api-version: '1.21'
+
+commands:
+  loadChunkUponPlayerLogout:
+    description: Will save specific chunks to force load when a specific player logouts from the server!
+    usage: /<command> [player] [x-Coordinate] [y-Coordinate]
